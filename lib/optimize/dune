@@ -1,0 +1,6 @@
+(library
+ (name optimize)
+ (public_name cakeml.optimize)
+ (wrapped false)
+ (libraries common ir)
+ (modules clos_interp bvi_let bvl_inline bvi_tailrec bvl_const bvl_handle data_space data_live data_simp))

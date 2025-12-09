@@ -1,0 +1,6 @@
+(library
+ (name transform)
+ (public_name cakeml.transform)
+ (wrapped false)
+ (libraries common ast ir optimize)
+ (modules flat_pattern flat_elim source_to_flat flat_to_clos clos_to_bvl bvl_to_bvi bvi_to_data))

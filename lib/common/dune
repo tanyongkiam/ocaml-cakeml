@@ -1,0 +1,5 @@
+(library
+ (name common)
+ (public_name cakeml.common)
+ (wrapped false)
+ (modules common namespace db_vars))

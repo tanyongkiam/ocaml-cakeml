@@ -1,0 +1,6 @@
+(library
+ (name ast)
+ (public_name cakeml.ast)
+ (wrapped false)
+ (libraries common)
+ (modules ast))

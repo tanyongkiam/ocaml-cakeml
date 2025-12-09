@@ -1,0 +1,6 @@
+(library
+ (name ir)
+ (public_name cakeml.ir)
+ (wrapped false)
+ (libraries common ast)
+ (modules flatLang closLang bvl bvi dataLang))

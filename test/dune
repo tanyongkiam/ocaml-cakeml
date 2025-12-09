@@ -1,0 +1,92 @@
+(executable
+ (name test_source_to_flat)
+ (modules test_source_to_flat)
+ (libraries common ast ir transform))
+
+(executable
+ (name test_flat_to_clos)
+ (modules test_flat_to_clos)
+ (libraries common ir transform))
+
+(executable
+ (name test_clos_to_bvl)
+ (modules test_clos_to_bvl)
+ (libraries common ir transform))
+
+(executable
+ (name test_bvl_to_bvi)
+ (modules test_bvl_to_bvi)
+ (libraries common ir transform))
+
+(executable
+ (name test_bvi_let)
+ (modules test_bvi_let)
+ (libraries common ir optimize))
+
+(executable
+ (name test_bvl_inline)
+ (modules test_bvl_inline)
+ (libraries common ir optimize))
+
+(executable
+ (name test_bvl_handle)
+ (modules test_bvl_handle)
+ (libraries common ir optimize))
+
+(rule
+ (alias runtest)
+ (action (run ./test_bvl_handle.exe)))
+
+(executable
+ (name test_bvi_tailrec)
+ (modules test_bvi_tailrec)
+ (libraries common ir optimize))
+
+(rule
+ (alias runtest)
+ (action (run ./test_bvi_tailrec.exe)))
+
+(executable
+ (name test_bvi_to_data)
+ (modules test_bvi_to_data)
+ (libraries common ir optimize transform))
+
+(rule
+ (alias runtest)
+ (action (run ./test_bvi_to_data.exe)))
+
+(executable
+ (name test_data_live)
+ (modules test_data_live)
+ (libraries common ir optimize))
+
+(rule
+ (alias runtest)
+ (action (run ./test_data_live.exe)))
+
+(executable
+ (name test_data_simp)
+ (modules test_data_simp)
+ (libraries common ir optimize))
+
+(rule
+ (alias runtest)
+ (action (run ./test_data_simp.exe)))
+
+(executable
+ (name test_data_space)
+ (modules test_data_space)
+ (libraries common ir optimize))
+
+(rule
+ (alias runtest)
+ (action (run ./test_data_space.exe)))
+
+(executable
+ (name test_bvl_const)
+ (modules test_bvl_const)
+ (libraries common ir optimize))
+
+(rule
+ (alias runtest)
+ (action (run ./test_bvl_const.exe)))
